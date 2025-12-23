@@ -1,10 +1,7 @@
-﻿using OpenQA.Selenium;
+﻿using NLog;
+using OpenQA.Selenium;
 using OpenQA.Selenium.Support.Events;
 using OpenQA.Selenium.Support.UI;
-using System;
-using System.Collections.Generic;
-using System.Text;
-using NLog;
 using SeleniumExtras.WaitHelpers;
 
 namespace VacancyClicker
